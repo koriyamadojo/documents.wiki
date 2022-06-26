@@ -1,6 +1,7 @@
 東北TECH道場 郡山道場の紹介
 ===
-![logo](https://user-images.githubusercontent.com/312248/175794421-ab1470a2-0297-4210-a7e4-b763e044431d.png)
+
+![logo](https://user-images.githubusercontent.com/312248/175794710-a93b3230-11be-4ee0-8f46-28cb7135b1b5.png)
 
 ### 東北TECH道場とは
 Google Japan 社等の協力を得て、2012年10月に 仙台、石巻、滝沢の3会場でスタートしました。 
