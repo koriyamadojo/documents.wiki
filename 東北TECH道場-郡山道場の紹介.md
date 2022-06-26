@@ -76,6 +76,11 @@ https://koriyamadojo.connpass.com/
 * イベント案内
     * [東北TECH道場 第7期 郡山道場 #1 (ハイブリッド開催) ](https://koriyamadojo.connpass.com/event/244850/)
 
+##### 関連資料
+* [Python入門 → 地理空間情報データ利活用](https://hackmd.io/@geopythonjp/HkppxtRP5/)
+* [Pythonの基礎](https://github.com/tomato-sugar/python_lesson)
+* [PythonフレームワークStreamlitを用いたWebアプリ制作入門](https://github.com/tomato-sugar/python_lesson/tree/main/streamlit_basic)
+
 ### 東北TECH道場 全道場共通の合同発表会
 定期的に、東北TECH道場 全道場合同発表会があります。
 
@@ -101,7 +106,7 @@ GDG (Google Developers Groups) https://gdg.community.dev/
 * GDGだからこそ支援できることが出てくる。
 
 ### 東北TECH道場のDiscord
-東北TECH道場では、Discordで活動をしています
+東北TECH道場はDiscordを使用して活動をしています
 
 Discordの招待コード
 * 東北TECH道場 郡山道場
