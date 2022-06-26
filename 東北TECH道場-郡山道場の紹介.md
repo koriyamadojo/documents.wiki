@@ -1,5 +1,6 @@
 東北TECH道場 郡山道場の紹介
 ===
+![logo](https://user-images.githubusercontent.com/312248/175794421-ab1470a2-0297-4210-a7e4-b763e044431d.png)
 
 ### 東北TECH道場とは
 Google Japan 社等の協力を得て、2012年10月に 仙台、石巻、滝沢の3会場でスタートしました。 
@@ -18,6 +19,7 @@ Google Japan 社等の協力を得て、2012年10月に 仙台、石巻、滝沢
 郡山道場が、ITの世界に触れる機会を増やし、その世界の面白さ、ものづくり楽しさを味わう場となることを願ってます。
 
 ### 各地の東北TECH道場
+
 * 石巻道場
 * 仙台道場
 * 盛岡道場
@@ -31,7 +33,8 @@ Google Japan 社等の協力を得て、2012年10月に 仙台、石巻、滝沢
 * 秋田道場
 * 南相馬道場
 
-http://www.tohokutechdojo.org/map.html
+#### 全道場案内
+* http://www.tohokutechdojo.org/map.html
 
 ### 特徴
 
@@ -51,13 +54,13 @@ http://www.tohokutechdojo.org/map.html
 1. アプリ作成講習
 1. 各自で開発作業
 1. 作業内容共有
-https://koriyamadojo.connpass.com/event/133538/
-
 
 ### 郡山道場の開催予定
 
+https://koriyamadojo.connpass.com/
+
 参加費無料
-毎月 第 4 土曜日 13:00～17:00
+毎月 第4土曜日 13:00～17:00
 * レクチャー
     * 5/28日(土) Python入門 → 地理空間情報データ利活用
     * 6/25日(土) PythonフレームワークStreamlitを用いたWebアプリ制作入門
@@ -69,8 +72,8 @@ https://koriyamadojo.connpass.com/event/133538/
 ※ 全ての回に参加出来なくても大丈夫です。  
 ※ 小学生以下の場合は、保護者の同伴が必要です。   
 
-https://koriyamadojo.connpass.com/event/244850/
-
+* イベント案内
+    * [東北TECH道場 第7期 郡山道場 #1 (ハイブリッド開催) ](https://koriyamadojo.connpass.com/event/244850/)
 
 ### 東北TECH道場 全道場共通の合同発表会
 定期的に、東北TECH道場 全道場合同発表会があります。
@@ -91,13 +94,19 @@ https://koriyamadojo.connpass.com/event/244850/
 
 ### GDGとは？
 
-GDG (Google Developers Groups)
+GDG (Google Developers Groups) https://gdg.community.dev/
+
 * Googleのプロダクト、APIなどに興味のある開発者のコミュニティ。
 * GDGだからこそ支援できることが出てくる。
 
-### Discordの招待コード
-* 東北TECH道場 郡山道場 https://discord.gg/52ubT7WPAk
-* 東北TECH道場 全道場 https://discord.gg/UNR27CQFTx 
+### 東北TECH道場のDiscord
+東北TECH道場では、Discordで活動をしています
+
+Discordの招待コード
+* 東北TECH道場 郡山道場
+    - https://discord.gg/52ubT7WPAk
+* 東北TECH道場 全道場
+    - https://discord.gg/UNR27CQFTx 
 
 #### Discordの使い方
 - https://kasobu.com/discord/
