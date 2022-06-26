@@ -1,4 +1,4 @@
-東北TECH道場 郡山道場の紹介
+東北TECH道場 郡山道場とは
 ===
 
 ![logo](https://user-images.githubusercontent.com/312248/175794710-a93b3230-11be-4ee0-8f46-28cb7135b1b5.png)
