@@ -88,7 +88,7 @@ https://koriyamadojo.connpass.com/
 ※ 小学生以下の場合は、保護者の同伴が必要です。   
 
 * イベント案内
-    * [東北TECH道場 第7期 郡山道場 #1 (ハイブリッド開催) ](https://koriyamadojo.connpass.com/event/244850/)
+    * [東北TECH道場 第7期 郡山道場](https://koriyamadojo.connpass.com/)
 
 ##### 関連資料
 * [Python入門 → 地理空間情報データ利活用](https://hackmd.io/@geopythonjp/HkppxtRP5/)
@@ -136,7 +136,3 @@ Discordの招待コード
 #### Discordの使い方
 - https://kasobu.com/discord/
 - https://support.discord.com/hc/ja
-
-
-
-
