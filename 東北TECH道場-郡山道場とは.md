@@ -76,7 +76,7 @@ https://koriyamadojo.connpass.com/
 * 6/25日(土) PythonフレームワークStreamlitを用いたWebアプリ制作入門
 * 7/23日(土) Pythonによる機械学習入門
 * 8月27日(土) 13:00～17:00 discordボットを作成しよう！
-* 9月24日(土) 13:00～17:00
+* 9月24日(土) 13:00～17:00 写真から3Dモデルを作成するフォトグラメトリ
 * 10月22日(土) 13:00～17:00
 * 11月26日(土) 13:00～17:00
 * 12月24日(土) 13:00～17:00
@@ -97,6 +97,8 @@ https://koriyamadojo.connpass.com/
 * [discordボットを作成しよう！](https://mizunanari.github.io/discord-bot-doc/)
     - [GitHub サンプル](https://github.com/Mizunanari/huiuchi-bot)
     - [Bot確認用サーバ](https://discord.gg/ZqPuHDFu)
+* 写真から3Dモデルを作成するフォトグラメトリ
+    - [手軽に3Dモデルを作成できる「フォトグラメトリ」をテストしてみた。](https://megafoon.co.jp/blog/2020/06/12/photogrammetry/)
 
 ### 東北TECH道場 全道場共通の合同発表会
 定期的に、東北TECH道場 全道場合同発表会があります。
