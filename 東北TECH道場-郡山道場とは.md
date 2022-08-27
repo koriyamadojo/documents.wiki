@@ -75,7 +75,7 @@ https://koriyamadojo.connpass.com/
 * 5/28日(土) Python入門 → 地理空間情報データ利活用
 * 6/25日(土) PythonフレームワークStreamlitを用いたWebアプリ制作入門
 * 7/23日(土) Pythonによる機械学習入門
-* 8月27日(土) 13:00～17:00 以降未定
+* 8月27日(土) 13:00～17:00 Discord ボット
 * 9月24日(土) 13:00～17:00
 * 10月22日(土) 13:00～17:00
 * 11月26日(土) 13:00～17:00
@@ -94,6 +94,9 @@ https://koriyamadojo.connpass.com/
 * [Python入門 → 地理空間情報データ利活用](https://hackmd.io/@geopythonjp/HkppxtRP5/)
 * [Pythonの基礎](https://github.com/tomato-sugar/python_lesson)
 * [PythonフレームワークStreamlitを用いたWebアプリ制作入門](https://github.com/tomato-sugar/python_lesson/tree/main/streamlit_basic)
+* [Discord bot](https://mizunanari.github.io/discord-bot-doc/)
+    - [GitHub サンプル](https://github.com/Mizunanari/huiuchi-bot)
+    - [Bot確認用サーバ](https://discord.gg/ZqPuHDFu)
 
 ### 東北TECH道場 全道場共通の合同発表会
 定期的に、東北TECH道場 全道場合同発表会があります。
