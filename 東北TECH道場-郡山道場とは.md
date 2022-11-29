@@ -79,7 +79,7 @@ https://koriyamadojo.connpass.com/
 * 9月24日(土) 写真から3Dモデルを作成するフォトグラメトリ
 * 10月22日(土) PythonでWebスクレイピングをやってみよう
 * 11月26日(土) Magentaを用いた機械学習作曲入門
-* 12月24日(土) 未定
+* 12月25日(日) FastAPIによるWebアプリの作成
 
 会場：郡山市の公共施設とオンラインでハイブリッド開催
 
@@ -103,6 +103,8 @@ https://koriyamadojo.connpass.com/
     - [20220903_PythonでWebスクレイピングをやってみよう.pptx](https://docs.google.com/presentation/d/1arVyToH7N_YhC30jSu9VQ3qUJHITN1Mx/edit?usp=sharing&ouid=112209134783912393065&rtpof=true&sd=true)
     - [scrapingpy.ipynb](https://colab.research.google.com/drive/1O92bH8rf7MMMKtyDS76qaaAmxX3dFXoH?usp=sharing)
     - [GitHub - scrapingpy-template](https://github.com/satakujp/scrapingpy-template)
+* [Magentaを用いた機械学習作曲入門](https://github.com/tomato-sugar/python_lesson/tree/main/magenta_basic)
+* FastAPIによるWebアプリの作成
 
 ### 東北TECH道場 全道場共通の合同発表会
 定期的に、東北TECH道場 全道場合同発表会があります。
